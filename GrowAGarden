@@ -1,0 +1,3 @@
+ID="a96c6ff1-adca-4291-befb-0f06585a9eda";
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/ThundarZ/Welcome/refs/heads/main/Main/GaG/Main.lua'))()
